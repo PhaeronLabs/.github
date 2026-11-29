@@ -1,4 +1,7 @@
-<img src="https://raw.githubusercontent.com/Phaeron-AI/.github/main/profile/phaeron-logo-for-dark-bg.png" alt="Phaeron Labs" width="360">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="phaeron-logo-for-dark-bg.png">
+  <img src="phaeron-logo-for-light-bg.png" alt="Phaeron Labs" width="360">
+</picture>
 
 ### We teach machines to see the world.
 
