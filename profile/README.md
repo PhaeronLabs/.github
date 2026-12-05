@@ -5,7 +5,7 @@
 
 ### We teach machines to see the world.
 
-Phaeron Labs is an independent research lab in Bangalore building spatial and generative
+Phaeron Labs is an independent research lab in Bengaluru building spatial and generative
 vision systems from first principles.
 
 **What we work on**
