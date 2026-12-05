@@ -9,13 +9,20 @@ Phaeron Labs is an independent research lab in Bangalore building spatial and ge
 vision systems from first principles.
 
 **What we work on**
-- 🧊 **3D reconstruction**: walkable scenes from shaky, dim, compressed phone video
-- 🌫️ **Generative vision**: diffusion models, image restoration and super-resolution
-- 🌍 **World models**: machines that learn how the world works
+-  **3D reconstruction**: walkable scenes from shaky, dim, compressed phone video
+-  **Generative vision**: diffusion models, image restoration and super-resolution
+-  **World models**: machines that learn how the world works
+-  **Training & Inference**: building training infrastructure.
+
+**Research Interests**
+- Deep Generative Modeling
+- Efficient AI and Model Compression
+- Scalable Learning with Limited Compute
+- World Models and Model-Based Learning
 
 **How we build**
 First principles · Local-first and privacy-respecting · Built from scratch · Made to scale
 
 
 
-🔗 [Website](https://your-domain) · ✉️ [EMAIL]
+🔗 [Website](https://phaeronlabs.tech) · ✉️ [EMAIL](ai.phaeron.labs@gmail.com)
